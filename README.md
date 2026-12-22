@@ -1,3 +1,5 @@
+![An orca leaps out of the sea while sonar rings spread below](.github/readme-assets/hero.svg)
+
 # ORCA — Marine Ecosystem Reasoning with Collaborative Agents
 
 Production-quality interactive marine intelligence workspace: a **conversational marine platform** combining an **interactive ocean map** (Leaflet + Esri Ocean basemap) with a **chat-driven reasoning workflow** and **real-time marine data integration**.
